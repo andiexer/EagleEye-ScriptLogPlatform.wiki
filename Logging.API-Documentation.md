@@ -7,7 +7,22 @@ Here you can find the detailed documentation about the Logging.API
 
 
 ### Get all logs by scriptinstance
-**URL** 
+> `GET` /api/scriptinstances/:id/logs
 
-`GET` /api/scriptinstance/:id/logs
+#### Description 
+returns all logs which are related to a specific script instance
+
+#### Parameters
+| Type | Name | Description | Schema | Default |
+| :--- | :--- | :---------  | :----- | :-----  |
+|    |   |   |  |  |
+
+#### Responses
+| Http Status | Description | Schema  | 
+| :-----------| :----------- | :------- |
+| **200** | returns list of logs  | \<Logs\> array  |
+| **404** | if scriptinstance with id was not found | No Content |
+| **400** | if something went really wrong | No Content |
+
+
 
