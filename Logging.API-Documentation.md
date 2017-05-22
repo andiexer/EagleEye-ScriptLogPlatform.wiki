@@ -20,7 +20,7 @@ returns all logs which are related to a specific script instance
 #### Responses
 | Http Status | Description | Schema  | 
 | :-----------| :----------- | :------- |
-| **200** | returns list of logs  | \<Logs\> array  |
+| **200** | returns list of logs  | \<[[Logs|ViewModels Logging.Api#Logs)]]\> array  |
 | **404** | if scriptinstance with id was not found | No Content |
 | **400** | if something went really wrong | No Content |
 
