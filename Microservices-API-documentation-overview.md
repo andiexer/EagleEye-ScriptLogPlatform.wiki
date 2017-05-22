@@ -6,7 +6,7 @@ Here you can find all api documentations to all available microservices
 
 * User.API
 * Scritps.API
-* Logging.API
+* [[Logging.API|Logging.API Documentation]]
 
 
 more to come...
